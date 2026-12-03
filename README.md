@@ -144,7 +144,6 @@ MC_RAG/
     ├── chunk_dataset.py    # 切分 CLI（→ chunks.jsonl）
     ├── embed_chunks.py     # 云端向量化 CLI（并发 + 断点续跑）
     ├── embed_local.py      # 本地 bge-m3 向量化（torch/transformers，产物格式一致）
-    ├── embed_watch.py      # 探测额度恢复后自动开跑
     ├── serve_local_embed.py   # 本地 embeddings HTTP 服务（OpenAI 兼容，8100）
     ├── serve_local_rerank.py  # 本地重排 HTTP 服务（DashScope 风格，8101）
     ├── serve_local_intent.py  # 意图分类 HTTP 服务（8102）
@@ -355,9 +354,6 @@ python scripts/embed_chunks.py --base-url http://127.0.0.1:8765/v1 --model mock-
 # 14) 正式向量化（阿里百炼 text-embedding-v4；实测并发 3、每批 10 条约 1450 块/分钟）
 set MC_RAG_EMBED_KEY=sk-xxx
 python scripts/embed_chunks.py --model text-embedding-v4 --batch-size 10 --workers 3
-
-# 14b) 额度还没到账时，挂一个守候进程：探通就自动开跑（每 2 分钟探一次）
-python scripts/embed_watch.py --interval 120 --workers 3 --batch-size 10
 
 # 15) 不接向量库时先暴力检索，抽查召回
 python scripts/search_local.py "红石中继器怎么延迟信号" --top 5
