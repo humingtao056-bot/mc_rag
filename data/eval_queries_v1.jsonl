@@ -1,0 +1,16 @@
+{"query": "红石中继器有几个延迟档位，怎么调整", "expected_doc_id": "mcwiki:红石中继器", "note": "wiki 机制"}
+{"query": "刷怪笼怎么让里面的怪物持续刷新", "expected_doc_id": "mcwiki:刷怪笼", "note": "wiki 机制"}
+{"query": "附魔台最高能附到多少级，书架要怎么摆", "expected_doc_id": "mcwiki:附魔台", "note": "wiki 玩法"}
+{"query": "药水怎么酿造，需要准备哪些材料", "expected_doc_id": "mcwiki:药水酿造", "note": "wiki 玩法"}
+{"query": "下界合金装备怎么获得、怎么升级", "expected_doc_id": "mcwiki:下界合金", "note": "wiki 物品"}
+{"query": "信标怎么激活，效果范围有多大", "expected_doc_id": "mcwiki:信标", "note": "wiki 方块"}
+{"query": "熔炉一次能烧多少个物品，燃料效率怎么样", "expected_doc_id": "mcwiki:熔炉", "note": "wiki 方块"}
+{"query": "村庄是怎么生成的，村民有哪些职业", "expected_doc_id": "mcwiki:村庄", "note": "wiki 结构"}
+{"query": "Minecraft 里一共有哪些种类的方块", "expected_doc_id": "mcwiki:方块", "note": "wiki 总览"}
+{"query": "基础红石电路怎么入门，信号强度怎么算", "expected_doc_id": "mcmod:post:1", "note": "mcmod 教程"}
+{"query": "工业时代2 的发电机和储电设备怎么做", "expected_doc_id": "mcmod:class:2", "note": "mcmod 模组"}
+{"query": "应用能源2 的 ME 网络怎么搭建和存储物品", "expected_doc_id": "mcmod:class:260", "note": "mcmod 模组"}
+{"query": "Complementary 光影怎么安装，对配置有什么要求", "expected_doc_id": "modrinth:shader:complementary-reimagined", "note": "modrinth 光影"}
+{"query": "better leaves 树叶资源包有什么效果", "expected_doc_id": "modrinth:resourcepack:better-leaves", "note": "modrinth 资源包"}
+{"query": "酿造台怎么使用，能酿哪些药水", "expected_doc_id": "mcwiki:酿造台", "note": "wiki 方块"}
+{"query": "下界合金升级需要什么模板，在哪里找", "expected_doc_id": "mcwiki:下界合金升级", "note": "wiki 物品"}

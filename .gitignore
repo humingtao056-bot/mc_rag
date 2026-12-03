@@ -1,0 +1,46 @@
+# 运行产物
+logs/
+data/raw/
+data/output/
+raw-probe/
+.tmp/
+.pip-cache/
+wheels/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+
+# 数据与二进制（体积大，不入库）
+# 整个 data/ 先忽略，只保留评测集和统计这类小而重要的文件
+data/*
+!data/eval_queries.jsonl
+!data/eval_queries_v1.jsonl
+!data/dataset_stats.json
+!data/chunk_stats.json
+models/
+deploy/data/
+deploy/bin/
+*.sqlite3
+*.sqlite3-*
+*.f32
+
+# pip/conda 临时目录（沙箱内可能删不掉，忽略即可）
+.ptmp/
+.pyenv13/
+.conda/
+.conda-cache/
+.pip-*/
+pip-build-tracker-*/
+pip-install-*/
+pip-target-*/
+pip-ephem-wheel-cache-*/
+pip-unpack-*/
+
+# 本地凭据与账号库
+data/auth.db*
+data/credentials.local.txt
+.env
+
+# 反代用临时浏览器 profile
+.edge*/

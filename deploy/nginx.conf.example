@@ -1,0 +1,43 @@
+# MC_RAG 反向代理（nginx 版，备用方案；Caddy 那份更省事）
+#
+# 用法：
+#   1) 准备证书（任选其一）：
+#      a. 有域名：用 certbot 申请，路径通常 /etc/letsencrypt/live/<域名>/
+#      b. 只在局域网：自己签一张，例如
+#           openssl req -x509 -newkey rsa:2048 -nodes -days 825 \
+#             -keyout mcrag-key.pem -out mcrag-cert.pem \
+#             -subj "/CN=mcrag.local" -addext "subjectAltName=IP:192.168.46.75"
+#         然后把这两个文件路径填到下面两行。
+#   2) 先起后端：python scripts/start_stack.py --public
+#   3) nginx -t && nginx -s reload
+#
+# 关键点：SSE（/api/stream）不能缓冲，且要带 X-Forwarded-Proto: https，
+# 后端才会给 Cookie 补 Secure（见 agent/server.py 的 _cookie_secure）。
+
+server {
+    listen 8443 ssl;
+    server_name 192.168.46.75;
+
+    ssl_certificate     D:/work/MC_RAG/deploy/tls/mcrag-cert.pem;
+    ssl_certificate_key D:/work/MC_RAG/deploy/tls/mcrag-key.pem;
+    ssl_protocols       TLSv1.2 TLSv1.3;
+
+    client_max_body_size 16m;
+
+    location / {
+        proxy_pass http://127.0.0.1:8091;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host              $host;
+        proxy_set_header X-Real-IP         $remote_addr;
+        proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header Connection        "";
+
+        # 流式问答：不攒包、不超时
+        proxy_buffering    off;
+        proxy_cache        off;
+        proxy_read_timeout 300s;
+        chunked_transfer_encoding on;
+    }
+}

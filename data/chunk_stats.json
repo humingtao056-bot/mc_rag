@@ -1,0 +1,52 @@
+{
+  "docs": 20303,
+  "docs_skipped": 125,
+  "chunks": 75935,
+  "duplicate_chunks": 5446,
+  "chars": 40943055,
+  "avg_chars": 539.2,
+  "p50": 454,
+  "p90": 979,
+  "max_chars": 1250,
+  "min_chars": 20,
+  "chunks_per_doc_avg": 4.0,
+  "chunks_per_doc_max": 283,
+  "per_type": {
+    "item": {
+      "chunks": 1259,
+      "chars": 384705
+    },
+    "mod": {
+      "chunks": 5393,
+      "chars": 1694646
+    },
+    "modpack": {
+      "chunks": 1821,
+      "chars": 674009
+    },
+    "resourcepack": {
+      "chunks": 2288,
+      "chars": 1295469
+    },
+    "shader": {
+      "chunks": 3128,
+      "chars": 1762292
+    },
+    "tutorial": {
+      "chunks": 18806,
+      "chars": 10980851
+    },
+    "wiki": {
+      "chunks": 43240,
+      "chars": 24151083
+    }
+  },
+  "params": {
+    "max_chars": 1000,
+    "min_chars": 300,
+    "overlap": 100,
+    "min_doc_chars": 0,
+    "dedupe": true
+  },
+  "elapsed_sec": 7.3
+}

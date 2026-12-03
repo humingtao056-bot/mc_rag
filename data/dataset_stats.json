@@ -1,0 +1,36 @@
+{
+  "total": 20303,
+  "chars": 45328489,
+  "sources": {
+    "wiki": {
+      "count": 8257,
+      "chars": 27684672
+    },
+    "mcmod_class": {
+      "count": 4074,
+      "chars": 1779935
+    },
+    "mcmod_post": {
+      "count": 4616,
+      "chars": 12270324
+    },
+    "mcmod_item": {
+      "count": 1131,
+      "chars": 395663
+    },
+    "modrinth_shader": {
+      "count": 1084,
+      "chars": 1798539
+    },
+    "modrinth_rp": {
+      "count": 1141,
+      "chars": 1399356
+    }
+  },
+  "dropped": {
+    "doc_id": 691,
+    "sha": 11,
+    "missing": 0,
+    "tidied": 114
+  }
+}

@@ -1,0 +1,64 @@
+{"query": "红石中继器有几个延迟档位，怎么调整", "expected_doc_id": "mcwiki:红石中继器", "note": "wiki 机制"}
+{"query": "刷怪笼怎么让里面的怪物持续刷新", "expected_doc_id": "mcwiki:刷怪笼", "note": "wiki 机制"}
+{"query": "附魔台最高能附到多少级，书架要怎么摆", "expected_doc_id": "mcwiki:附魔台", "note": "wiki 玩法"}
+{"query": "药水怎么酿造，需要准备哪些材料", "expected_doc_id": "mcwiki:药水酿造", "note": "wiki 玩法"}
+{"query": "下界合金装备怎么获得、怎么升级", "expected_doc_id": "mcwiki:下界合金", "note": "wiki 物品"}
+{"query": "信标怎么激活，效果范围有多大", "expected_doc_id": "mcwiki:信标", "note": "wiki 方块"}
+{"query": "熔炉一次能烧多少个物品，燃料效率怎么样", "expected_doc_id": "mcwiki:熔炉", "note": "wiki 方块"}
+{"query": "村庄是怎么生成的，村民有哪些职业", "expected_doc_id": "mcwiki:村庄", "note": "wiki 结构"}
+{"query": "Minecraft 里一共有哪些种类的方块", "expected_doc_id": "mcwiki:方块", "note": "wiki 总览"}
+{"query": "基础红石电路怎么入门，信号强度怎么算", "expected_doc_id": "mcmod:post:1", "note": "mcmod 教程"}
+{"query": "工业时代2 的发电机和储电设备怎么做", "expected_doc_id": "mcmod:class:2", "note": "mcmod 模组"}
+{"query": "应用能源2 的 ME 网络怎么搭建和存储物品", "expected_doc_id": "mcmod:class:260", "note": "mcmod 模组"}
+{"query": "Complementary 光影怎么安装，对配置有什么要求", "expected_doc_id": "modrinth:shader:complementary-reimagined", "note": "modrinth 光影"}
+{"query": "better leaves 树叶资源包有什么效果", "expected_doc_id": "modrinth:resourcepack:better-leaves", "note": "modrinth 资源包"}
+{"query": "酿造台怎么使用，能酿哪些药水", "expected_doc_id": "mcwiki:酿造台", "note": "wiki 方块"}
+{"query": "下界合金升级需要什么模板，在哪里找", "expected_doc_id": "mcwiki:下界合金升级", "note": "wiki 物品"}
+{"query": "红石比较器怎么检测箱子里的物品数量", "expected_doc_id": "mcwiki:红石比较器", "expected_title": "红石比较器", "note": "容器信号强度"}
+{"query": "活塞最多能推多少个方块", "expected_doc_id": "mcwiki:活塞", "expected_title": "活塞", "note": "推动上限"}
+{"query": "侦测器怎么检测方块更新", "expected_doc_id": "mcwiki:侦测器", "expected_title": "侦测器", "note": "面向与脉冲"}
+{"query": "附魔台最高能附到多少级", "expected_doc_id": "mcwiki:附魔台", "expected_title": "附魔台", "note": "30 级机制"}
+{"query": "铁砧修理装备要花多少经验", "expected_doc_id": "mcwiki:铁砧", "expected_title": "铁砧", "note": "累积惩罚"}
+{"query": "酿造台怎么酿治疗药水", "expected_doc_id": "mcwiki:酿造台", "expected_title": "酿造台", "note": "酿造流程"}
+{"query": "信标怎么给周围玩家加力量效果", "expected_doc_id": "mcwiki:信标", "expected_title": "信标", "note": "信标金字塔"}
+{"query": "下界合金锭怎么做", "expected_doc_id": "mcwiki:下界合金锭", "expected_title": "下界合金锭", "note": "升级模板"}
+{"query": "末影龙怎么打", "expected_doc_id": "mcwiki:末影龙", "expected_title": "末影龙", "note": "末地战"}
+{"query": "凋灵怎么召唤", "expected_doc_id": "mcwiki:凋灵", "expected_title": "凋灵", "note": "召唤方式"}
+{"query": "村民怎么繁殖", "expected_doc_id": "mcwiki:村民", "expected_title": "村民", "note": "繁殖条件"}
+{"query": "掠夺者袭击是怎么触发的", "expected_doc_id": "mcwiki:袭击", "expected_title": "袭击", "note": "不祥之兆"}
+{"query": "潮涌核心怎么激活", "expected_doc_id": "mcwiki:潮涌核心", "expected_title": "潮涌核心", "note": "框架结构"}
+{"query": "高炉和普通熔炉有什么区别", "expected_doc_id": "mcwiki:高炉", "expected_title": "高炉", "note": "冶炼对比"}
+{"query": "漏斗怎么把物品送进箱子", "expected_doc_id": "mcwiki:漏斗", "expected_title": "漏斗", "note": "传输方向"}
+{"query": "矿车怎么加速", "expected_doc_id": "mcwiki:动力铁轨", "expected_title": "动力铁轨", "note": "充能与加速"}
+{"query": "鞘翅怎么起飞和加速", "expected_doc_id": "mcwiki:鞘翅", "expected_title": "鞘翅", "note": "烟花火箭"}
+{"query": "潜影盒怎么染色", "expected_doc_id": "mcwiki:潜影盒", "expected_title": "潜影盒", "note": "染色"}
+{"query": "命令方块怎么用", "expected_doc_id": "mcwiki:命令方块", "expected_title": "命令方块", "note": "基本用法"}
+{"query": "记分板怎么显示在屏幕侧边", "expected_doc_id": "mcwiki:记分板", "expected_title": "记分板", "note": "sidebar"}
+{"query": "数据包放在哪个文件夹", "expected_doc_id": "mcwiki:数据包", "expected_title": "数据包", "note": "安装路径"}
+{"query": "结构方块怎么保存建筑", "expected_doc_id": "mcwiki:结构方块", "expected_title": "结构方块", "note": "保存模式"}
+{"query": "蜜蜂怎么采蜜", "expected_doc_id": "mcwiki:蜜蜂", "expected_title": "蜜蜂", "note": "蜂巢与花粉"}
+{"query": "美西螈怎么驯服", "expected_doc_id": "mcwiki:美西螈", "expected_title": "美西螈", "note": "桶装与繁殖"}
+{"query": "监守者怎么打", "expected_doc_id": "mcwiki:监守者", "expected_title": "监守者", "note": "战斗策略"}
+{"query": "远古城市在哪里找", "expected_doc_id": "mcwiki:远古城市", "expected_title": "远古城市", "note": "深暗之域"}
+{"query": "试炼密室怎么刷", "expected_doc_id": "mcwiki:试炼密室", "expected_title": "试炼密室", "note": "试炼刷怪笼"}
+{"query": "铜块为什么会变绿", "expected_doc_id": "mcwiki:铜块", "expected_title": "铜块", "note": "氧化"}
+{"query": "紫水晶碎片怎么获得", "expected_doc_id": "mcwiki:紫水晶", "expected_title": "紫水晶", "note": "晶洞"}
+{"query": "工业时代2的核反应堆怎么发电", "expected_doc_id": "mcmod:class:2", "expected_title": "[IC2]工业时代2 (Industrial Craft 2)", "note": "IC2 核电站", "expected_doc_ids": ["mcmod:class:2", "mcmod:post:208", "mcmod:post:1870", "mcmod:post:2316"]}
+{"query": "匠魂怎么造工具", "expected_doc_id": "mcmod:class:683", "expected_title": "[TiC2]匠魂2 (Tinkers' Construct 2)", "note": "Tinkers", "expected_doc_ids": ["mcmod:class:683", "mcmod:post:41", "mcmod:post:51", "mcmod:post:236", "mcmod:post:254", "mcmod:post:316", "mcmod:post:522", "mcmod:post:569", "mcmod:post:588", "mcmod:post:590", "mcmod:post:613", "mcmod:post:705", "mcmod:post:827", "mcmod:post:872", "mcmod:post:922", "mcmod:post:1014", "mcmod:post:1075", "mcmod:post:1082", "mcmod:post:1231", "mcmod:post:1233", "mcmod:post:1251", "mcmod:post:1253", "mcmod:post:1294", "mcmod:post:1326", "mcmod:post:1369", "mcmod:post:1417", "mcmod:post:1486", "mcmod:post:1501", "mcmod:post:1524", "mcmod:post:1531", "mcmod:post:1539", "mcmod:post:1542", "mcmod:post:1553", "mcmod:post:1613", "mcmod:post:1674", "mcmod:post:1689", "mcmod:post:1766", "mcmod:post:1776", "mcmod:post:1818", "mcmod:post:1819"]}
+{"query": "应用能源2的存储网络怎么搭", "expected_doc_id": "mcmod:class:260", "expected_title": "[AE2]应用能源2 (Applied Energistics 2)", "note": "ME 网络", "expected_doc_ids": ["mcmod:class:260", "mcmod:post:270", "mcmod:post:2088", "mcmod:post:2845"]}
+{"query": "植物魔法怎么自动产魔", "expected_doc_id": "mcmod:class:332", "expected_title": "[BOT]植物魔法 (Botania)", "note": "魔力池", "expected_doc_ids": ["mcmod:class:332", "mcmod:post:178", "mcmod:post:249", "mcmod:post:260", "mcmod:post:527", "mcmod:post:773", "mcmod:post:861", "mcmod:post:874", "mcmod:post:1244", "mcmod:post:1247", "mcmod:post:1363", "mcmod:post:1743", "mcmod:post:1960", "mcmod:post:2477", "mcmod:post:2586", "mcmod:post:2657", "mcmod:post:3589", "mcmod:post:3776", "mcmod:post:3857", "mcmod:post:4282", "mcmod:post:4416", "mcmod:post:4694"]}
+{"query": "神秘时代的研究台怎么用", "expected_doc_id": "mcmod:class:956", "expected_title": "[TC6]神秘时代6 (Thaumcraft 6)", "note": "研究", "expected_doc_ids": ["mcmod:class:956", "mcmod:post:13", "mcmod:post:87", "mcmod:post:95", "mcmod:post:127", "mcmod:post:194", "mcmod:post:197", "mcmod:post:223", "mcmod:post:225", "mcmod:post:226", "mcmod:post:301", "mcmod:post:376", "mcmod:post:499", "mcmod:post:516", "mcmod:post:549", "mcmod:post:554", "mcmod:post:651", "mcmod:post:657", "mcmod:post:723", "mcmod:post:779", "mcmod:post:813", "mcmod:post:1115", "mcmod:post:2385", "mcmod:post:3077", "mcmod:post:3894", "mcmod:post:4610"]}
+{"query": "沉浸工程的焦炉怎么用", "expected_doc_id": "mcmod:class:463", "expected_title": "[IE]沉浸工程 (Immersive Engineering)", "note": "焦炉", "expected_doc_ids": ["mcmod:class:463", "mcmod:post:323", "mcmod:post:521", "mcmod:post:1334", "mcmod:post:1707", "mcmod:post:3635", "mcmod:post:3696", "mcmod:post:4207", "mcmod:post:4221", "mcmod:post:4368", "mcmod:post:4480"]}
+{"query": "星辉魔法的祭坛怎么建", "expected_doc_id": "mcmod:class:639", "expected_title": "[AS]星辉魔法 (Astral Sorcery)", "note": "祭坛", "expected_doc_ids": ["mcmod:class:639", "mcmod:post:836", "mcmod:post:858", "mcmod:post:897", "mcmod:post:898", "mcmod:post:902", "mcmod:post:962", "mcmod:post:1538", "mcmod:post:1782", "mcmod:post:2639", "mcmod:post:3454"]}
+{"query": "热力膨胀的机器怎么供能", "expected_doc_id": "mcmod:class:634", "expected_title": "[TE5]热力膨胀5 (Thermal Expansion 5)", "note": "RF 能量", "expected_doc_ids": ["mcmod:class:634", "mcmod:post:232", "mcmod:post:308", "mcmod:post:1341", "mcmod:post:1664", "mcmod:post:1667"]}
+{"query": "通用机械的裂变反应堆怎么做", "expected_doc_id": "mcmod:class:187", "expected_title": "[Mek]通用机械 (Mekanism)", "note": "裂变反应堆", "expected_doc_ids": ["mcmod:class:187", "mcmod:post:116", "mcmod:post:118", "mcmod:post:121", "mcmod:post:246", "mcmod:post:250", "mcmod:post:297", "mcmod:post:664", "mcmod:post:825", "mcmod:post:1420", "mcmod:post:1443", "mcmod:post:1445", "mcmod:post:1479", "mcmod:post:1714", "mcmod:post:2129", "mcmod:post:2626", "mcmod:post:2834", "mcmod:post:3442", "mcmod:post:4160", "mcmod:post:4471", "mcmod:post:4674"]}
+{"query": "血魔法的祭坛怎么升级", "expected_doc_id": "mcmod:class:219", "expected_title": "[BM]血魔法 (Blood Magic)", "note": "祭坛等级", "expected_doc_ids": ["mcmod:class:219", "mcmod:post:511", "mcmod:post:1059", "mcmod:post:1130", "mcmod:post:1657", "mcmod:post:1907", "mcmod:post:1954", "mcmod:post:2130", "mcmod:post:2162", "mcmod:post:2272", "mcmod:post:2343", "mcmod:post:2355", "mcmod:post:2398", "mcmod:post:2445", "mcmod:post:2665", "mcmod:post:3209", "mcmod:post:3404"]}
+{"query": "WorldEdit 怎么复制一片建筑", "expected_doc_id": "mcmod:post:3192", "expected_title": "WorldEdit基础教程", "note": "WE 基础"}
+{"query": "基础红石电路里刻和游戏刻是什么关系", "expected_doc_id": "mcmod:post:1", "expected_title": "基础红石电路教程", "note": "时间单位"}
+{"query": "甘蔗怎么自动收割", "expected_doc_id": "mcwiki:甘蔗", "expected_title": "甘蔗", "note": "农场设计"}
+{"query": "南瓜农场怎么自动化", "expected_doc_id": "mcwiki:南瓜", "expected_title": "南瓜", "note": "观察者收割"}
+{"query": "BSL 光影怎么调亮度", "expected_doc_id": "modrinth:shader:bsl-shaders", "expected_title": "BSL Shaders", "note": "光影设置"}
+{"query": "Complementary 光影怎么开启光追效果", "expected_doc_id": "modrinth:shader:complementary-unbound", "expected_title": "Complementary Shaders - Unbound", "note": "shader options"}
+{"query": "Iris 和 OptiFine 有什么区别", "expected_doc_id": "mcwiki:光影", "expected_title": "光影", "note": "加载器对比"}
+{"query": "Better Leaves 树叶资源包有什么用", "expected_doc_id": "modrinth:resourcepack:betterleaves", "expected_title": "Better Leaves", "note": "资源包"}
+{"query": "Fresh Animations 需要什么前置模组", "expected_doc_id": "modrinth:resourcepack:fresh-animations", "expected_title": "Fresh Animations", "note": "EMF/ETF"}
