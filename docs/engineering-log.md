@@ -277,7 +277,7 @@ python scripts/merge_datasets.py
 `data/output_modrinth`、`data/output_modrinth_rp`，按 `doc_id` 与 `content_sha256` 双重去重，输出
 `data/dataset.jsonl` 与 `data/dataset_stats.json`（各来源条数/字数、`doc_type` 分布）。
 
-## 已抓到的数据（2026-11-08 12:30 完成）
+## 已抓到的数据
 
 数据获取阶段已全部结束。最终产物 `data\dataset.jsonl`：**19172 条 / 4493.3 万字 / 94.3 MB**，
 `data\dataset_stats.json` 记录同样的统计。
