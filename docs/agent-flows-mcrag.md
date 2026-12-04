@@ -153,17 +153,3 @@ S1 选型（核心/版本/插件清单）
  → 单 Agent 直达 / Pipeline（new_version_migration、modpack_build、troubleshoot、learn）
  → SSE 流式（节点级进度：正在解析日志… 正在查兼容性… 正在生成修复方案…）
 ```
-
----
-
-## 三、六张图里我认为最该抄的四个点
-
-1. **低置信度入待办池**（QA 的 `enqueue_pending`）——把失败问题变成数据飞轮，我们正好有造数/评测流水线。
-2. **五阶段状态机 + 追问上限**（Interview）——多轮 Agent 不跑偏的关键，比"让 LLM 自由发挥"稳得多。
-3. **HitL interrupt 冻结/恢复**（Exam）——危险动作必须能暂停等确认，且状态可持久化（我们用 Redis checkpointer）。
-4. **质量门控 Pipeline**（Resume→Interview 的 60 分线）——前序不达标就不进下一步，避免"看似完成实则不可用"。
-
-## 四、两个我不建议照抄的点
-
-1. **LLM 6 类路由**：我们 BERT 毫秒级、99.6%，别为了"看起来像 Agent"每问都花 1–2 s。改成 BERT 先行 + LLM 兜底。
-2. **默认开 HyDE / 多子查询**：我们实测在中文 Minecraft 语料上"抬尾压头"，citation_hit 73.4% → 70.3%，必须默认关、按场景开（如"帮我对比 A 和 B"这种才开子查询）。
